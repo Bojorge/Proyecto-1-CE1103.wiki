@@ -11,6 +11,9 @@ ser retado a graficar lo que el juego envie
 registrarse con un nombre de usuario para diferenciarme de los otros jugadores en espera.
 que se vayan eliminando las áreas que ya han sido completadas.
 deseo obtener puntos al crear una figura.
+***
+
+![](![](https://lh3.googleusercontent.com/4QlFmTuIH8CmXGf6XFZrmuxwx85QXcOO-qbUQAcIRiLkaHANYbVC7z_XWeJicE5hsMer=s169))
 
 
 ***
@@ -44,5 +47,3 @@ Graficar lo obtenido por el servidor.
 2. Reconocer cuando es permitido dibujar la línea.
 3. Graficar la línea.
 
-***
-````
