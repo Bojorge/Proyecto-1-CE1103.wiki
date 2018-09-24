@@ -20,5 +20,8 @@ Reconocer figuras.
 Asignarles valores a las figuras
 
 ## 6. Yo como usuario deseo poder unir puntos.
+Crear un canvas.
+Reconocer cuando es permitido dibujar la línea.
+Graficar la línea.
 Recolectar la posicion del mouse.
 Poder realizar la opción click del mouse.
