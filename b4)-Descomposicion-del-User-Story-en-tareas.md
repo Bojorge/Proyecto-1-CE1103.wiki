@@ -1,4 +1,4 @@
-#1. Yo como usuario quiero jugar contra otro jugador.
+#1 Yo como usuario quiero jugar contra otro jugador.
 Crear un servidor.
 Conectar ambos jugadores.
 Ponerlos en una cola.
