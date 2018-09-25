@@ -1,0 +1,1 @@
+Se utiliza una lista enlazada para ingresar a los jugadores que están en espera
