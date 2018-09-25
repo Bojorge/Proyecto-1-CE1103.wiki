@@ -1,0 +1,2 @@
+Se utilizan matrices para formar la cuadricula en la pantalla, los elementos almacenados en cada campo de la matriz son etiquetas de las cuales se obtiene su ubicación
+Se utilizan sockets para enviar mensajes entre los clientes y mantener el estado actual del juego entre estos
