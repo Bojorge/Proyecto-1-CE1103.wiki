@@ -12,7 +12,7 @@ Se crea una interfaz para el registro de usuario y esta funciona como el patrón
 
 Se desarrolla la lógica básica del juego
 
-# Bloqu 3
+# Bloque 3
 * Yo como usuario quiero ser retado a graficar lo que el juego envie.
 * Yo como usuario quiero jugar contra otro jugador.
 
