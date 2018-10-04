@@ -1,4 +1,4 @@
-# Historias de usuario
+# Historias de Usuario
 
 Yo como usuario quiero jugar contra otro jugador.
 
@@ -14,7 +14,7 @@ Yo como usuario deseo poder unir los puntos.
 
 # Features
 
-Jugar multijugador.
+Jugar Multijugador.
 
 Crear líneas.
 
